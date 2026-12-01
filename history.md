@@ -13,7 +13,7 @@ system, or when my son wants to play games or view Youtube videos on the desktop
 
 * 1986: CSG6510, ~1MHz (PAL C64)
 * 1990: NEC V20, 8MHz. (JUKO Turbo Motherboard). Hercules Graphics. 640K or 1MB RAM (can't remember well)
-* 1992: AMD Am386, 40MHz, 1MB RAM, Hercules. Monochrome VGA later.
+* 1992: AMD Am386, 40MHz, 1MB RAM, Hercules. Monochrome VGA later + Acumos AVGA-1.
 * 1993: My father bought me an Edison SV1428 VGA monitor with some kind of Trident adapter (probably 8900CL-series). 
 * 1995: Cyrix 486 clone (probably 5x86-100 or similar model), 4MB RAM
 * 1996: AMD 486DX4, 100MHz, 20MB RAM, ALi-M3145 graphics.
@@ -31,6 +31,8 @@ system, or when my son wants to play games or view Youtube videos on the desktop
 * 2010: Intel Core i3-540 3.0GHz, 8GB RAM, Radeon 5770
 * 2011: Intel Core i7-870 2.93GHz, 8GB
 * 2014: Intel Core i7-4790K 4.0GHz, 16GB, Radeon R7 270X
-* 2017: Apple Macbook Pro 13-inch, 4GB RAM
+* 2017: Apple Macbook Pro 13-inch, Intel i5, 8GB RAM
 * 2018: Intel Core i7-4790K 4.0GHz, 16GB, NVidia Geforce GTX 1070
-
+* 2021: Lenovo Thinkpad T14, AMD Ryzen 4750U, 32GB.
+* 2024: AMD Ryzen 9 7950X, 4.7GHz, 64GB, NVidia RTX 4060
+  
