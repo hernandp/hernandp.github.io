@@ -15,6 +15,7 @@ system, or when my son wants to play games or view Youtube videos on the desktop
 * 1990: NEC V20, 8MHz. (JUKO Turbo Motherboard). Hercules Graphics. 640K or 1MB RAM (can't remember well)
 * 1992: AMD Am386, 40MHz, 1MB RAM, Hercules. Monochrome VGA later + Acumos AVGA-1.
 * 1993: My father bought me an Edison SV1428 VGA monitor with some kind of Trident adapter (probably 8900CL-series). 
+* 1994: + 387 coprocessor, probably some clone I dont remember (IIT/Cyrix etc)
 * 1995: Cyrix 486 clone (probably 5x86-100 or similar model), 4MB RAM
 * 1996: AMD 486DX4, 100MHz, 20MB RAM, ALi-M3145 graphics.
 * 1997: Intel Pentium (P54C, no-MMX) 166MHz, 16MB RAM, Trident 9685 + 3DFX Voodoo
