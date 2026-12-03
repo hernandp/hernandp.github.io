@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<div class="intro">
+  <h1>{{ site.title | escape }}</h1>
+  <p>{{ site.description | escape }}</p>
+</div>
+
+<section class="home-section" aria-labelledby="featured-project">
+  <div class="section-heading">
+    <h2 id="featured-project">Featured project</h2>
+    <a href="{{ '/projects/' | relative_url }}">All projects</a>
+  </div>
+  {% include benteveo-summary.html %}
+</section>
+
+<section class="home-section" aria-labelledby="recent-writing">
+  <div class="section-heading">
+    <h2 id="recent-writing">Recent writing</h2>
+    <a href="{{ '/writing/' | relative_url }}">View archive</a>
+  </div>
+  {% include post-list.html limit=5 %}
+</section>

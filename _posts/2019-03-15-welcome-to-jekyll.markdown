@@ -3,6 +3,7 @@ layout: post
 title:  "AARGH to Jekyll!"
 date:   2019-03-15 17:56:11 -0300
 categories: jekyll dkdkkd
+permalink: /jekyll/dkdkkd/2019/03/15/welcome-to-jekyll.html
 author: "Hernán Di Pietro <hernan.di.pietro@gmail.com>"
 ---
 You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
