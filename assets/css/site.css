@@ -1,11 +1,12 @@
 :root {
   color-scheme: light;
-  --paper: #f9f8f4;
-  --ink: #222720;
-  --muted: #545b51;
-  --accent: #245b43;
-  --rule: #d9ddd3;
-  --project: #eef1e9;
+  --paper: #fffbee;
+  --ink: #282a37;
+  --muted: #56586a;
+  --accent: #454582;
+  --rule: #e8dfbd;
+  --project: #f7efce;
+  --top-bar: #282845;
   --site-font: Inter, system-ui, sans-serif;
 }
 
@@ -62,7 +63,7 @@ a:focus-visible {
 }
 
 .site-header {
-  background: var(--ink);
+  background: var(--top-bar);
   color: var(--paper);
 }
 
@@ -75,7 +76,7 @@ a:focus-visible {
 }
 
 .header-inner {
-  padding-block: 1.2rem;
+  padding-block: 0.6rem;
 }
 
 .header-inner nav, .footer-links, .on-this-page {
@@ -109,7 +110,11 @@ a:focus-visible {
 
 main {
   flex: 1 0 auto;
-  padding-block: clamp(2.75rem, 9vw, 5.75rem) 4rem;
+  padding-block: clamp(1.375rem, 4.5vw, 2.875rem) 4rem;
+}
+
+.breadcrumb {
+  margin-block-start: 0.5em;
 }
 
 h1, h2, h3 {
@@ -231,6 +236,31 @@ h1 {
   overflow-x: auto;
   padding: 1rem;
   background: var(--project);
+}
+
+.warning {
+  position: relative;
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  padding-inline-start: 2.75rem;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--project);
+}
+
+.warning::before {
+  content: "⚠︎" / "";
+  position: absolute;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 0.9rem;
+  color: var(--accent);
+}
+
+.warning > :first-child {
+  margin-block-start: 0;
+}
+
+.warning > :last-child {
+  margin-block-end: 0;
 }
 
 .on-this-page {
