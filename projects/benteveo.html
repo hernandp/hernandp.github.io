@@ -5,6 +5,7 @@ description: A driver for the HP LaserJet 1005 on Windows 10 and 11 (x64).
 section: projects
 permalink: /projects/benteveo/
 redirect_from: /benteveo/
+crypto_donations: []
 ---
 <article class="prose">
   <p class="breadcrumb"><a href="{{ '/projects/' | relative_url }}">Projects</a></p>
@@ -16,14 +17,41 @@ redirect_from: /benteveo/
     <a href="#compatibility">Compatibility</a>
     <a href="#installation">Installation</a>
     <a href="#downloads-and-source">Downloads and source</a>
+    <a href="#support">Support the project</a>
   </nav>
 
   <h2 id="compatibility">Compatibility</h2>
   <p>Benteveo is for the HP LaserJet 1005 on 64-bit Windows 10 and Windows 11.</p>
+  <aside class="warning" id="printer-compatibility-warning" role="note" aria-label="Warning">
+    <p>Note that the M1005/P1005 are different printers not supported by Benteveo.</p>
+  </aside>
 
   <h2 id="installation">Installation</h2>
   <p>Installation instructions will be added here.</p>
 
   <h2 id="downloads-and-source">Downloads and source</h2>
   <p>Download and source links will be added here.</p>
+
+  <h2 id="support">Support the project</h2>
+  <p>If Benteveo helped you keep your printer in use, consider making a contribution.
+    Your support helps me maintain the driver and develop similar projects that keep older hardware working.</p>
+  <p><a href="https://github.com/sponsors/hernandp">Support my work on GitHub Sponsors</a>.</p>
+
+  {% if page.crypto_donations.size > 0 %}
+  <h3>Crypto donations</h3>
+  <p>Use the asset and network listed for the receiving address.</p>
+  <dl>
+    {% for donation in page.crypto_donations %}
+    <dt>{{ donation.asset | escape }} ({{ donation.network | escape }})</dt>
+    <dd>
+      <code>{{ donation.address | escape }}</code>
+      {% if donation.payment_url %}
+      <a href="{{ donation.payment_url | escape }}">Donate {{ donation.asset | escape }} on {{ donation.network | escape }}</a>
+      {% endif %}
+    </dd>
+    {% endfor %}
+  </dl>
+  {% else %}
+  <p>Receiving addresses and networks for USDT, USDC, and BTC will be added here.</p>
+  {% endif %}
 </article>
