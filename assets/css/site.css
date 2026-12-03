@@ -1,5 +1,6 @@
 :root {
   color-scheme: light;
+  scrollbar-gutter: stable;
   --paper: #fffbee;
   --ink: #282a37;
   --muted: #56586a;
@@ -29,7 +30,7 @@ pre, code, kbd, samp {
 }
 
 .frame {
-  width: min(46rem, calc(100% - 2 * clamp(1.25rem, 5vw, 2.5rem)));
+  width: min(55.2rem, calc(100% - 2 * clamp(1.25rem, 5vw, 2.5rem)));
   margin-inline: auto;
 }
 
