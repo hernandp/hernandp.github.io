@@ -223,6 +223,13 @@ h1 {
   overflow-wrap: anywhere;
 }
 
+.article-lede {
+  margin-block: 1.15rem 1.25rem;
+  color: var(--muted);
+  font-size: clamp(1.25rem, 2.25vw, 1.375rem);
+  line-height: 1.55;
+}
+
 .prose > h2 {
   margin-top: 2rem;
   font-size: 1.75rem;
@@ -231,6 +238,22 @@ h1 {
 .prose img {
   max-width: 100%;
   height: auto;
+}
+
+.article-figure {
+  margin: 1.25rem 0;
+}
+
+.article-figure img {
+  display: block;
+}
+
+.article-figure figcaption {
+  margin-block-start: 0.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-style: italic;
+  line-height: 1.5;
 }
 
 .prose pre {
