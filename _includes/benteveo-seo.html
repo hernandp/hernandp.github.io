@@ -1,0 +1,29 @@
+{% assign benteveo_seo = site.data.benteveo %}
+{% assign benteveo_canonical = page.url | absolute_url %}
+{% assign benteveo_image = benteveo_seo.image | absolute_url %}
+<link rel="canonical" href="{{ benteveo_canonical | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ localized_title | escape }}">
+<meta property="og:locale" content="{{ page.og_locale | escape }}">
+<meta property="og:title" content="{{ page.seo_title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ benteveo_canonical | escape }}">
+<meta property="og:image" content="{{ benteveo_image | escape }}">
+<meta property="og:image:alt" content="{{ page.image_alt | escape }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ page.seo_title | escape }}">
+<meta name="twitter:description" content="{{ page.description | escape }}">
+<meta name="twitter:image" content="{{ benteveo_image | escape }}">
+<meta name="twitter:image:alt" content="{{ page.image_alt | escape }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": {{ benteveo_seo.name | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": {{ benteveo_canonical | jsonify }},
+  "codeRepository": {{ benteveo_seo.repository | jsonify }},
+  "license": {{ benteveo_seo.license | jsonify }},
+  "runtimePlatform": {{ benteveo_seo.platform | jsonify }}
+}
+</script>

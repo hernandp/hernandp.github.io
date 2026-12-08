@@ -21,8 +21,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ localized_title | escape }}</title>
+  <title>{% if page.seo_title %}{{ page.seo_title | escape }}{% else %}{% if page.title %}{{ page.title | escape }} · {% endif %}{{ localized_title | escape }}{% endif %}</title>
   <meta name="description" content="{{ page.description | default: locale.description | default: site.description | escape }}">
+  {% if page.translation_key == 'benteveo' %}
+    {% include benteveo-seo.html %}
+  {% endif %}
   {% if translation %}
   <link rel="alternate" hreflang="{{ page_lang }}" href="{{ page.url | absolute_url }}">
   <link rel="alternate" hreflang="{{ other_lang }}" href="{{ translation.url | absolute_url }}">

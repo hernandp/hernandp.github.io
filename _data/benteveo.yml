@@ -1,0 +1,7 @@
+name: Project Benteveo
+version: "0.9.1"
+repository: https://github.com/hernandp/OpenHPZJS1005-x64-drv
+license: https://github.com/hernandp/OpenHPZJS1005-x64-drv/blob/main/LICENSE
+download: https://github.com/hernandp/OpenHPZJS1005-x64-drv/releases/download/0.9.1/Benteveo-HPLJ1005-x64-0.9.1-certum-signed.zip
+platform: Windows 10 22H2 (x64) and Windows 11 (x64)
+image: /img/benteveo-logo.jpg
