@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% assign page_lang = page.lang | default: 'en' %}
+{% assign locale = site.data.locales[page_lang] %}
+<div class="intro">
+  <h1>{{ locale.site_title | default: site.title | escape }}</h1>
+  <p>{{ locale.description | default: site.description | escape }}</p>
+</div>
+
+<section class="home-section" aria-labelledby="featured-project">
+  <div class="section-heading">
+    <h2 id="featured-project">{{ locale.featured_project }}</h2>
+    <a href="{{ locale.projects_url | relative_url }}">{{ locale.all_projects }}</a>
+  </div>
+  {% include benteveo-summary.html %}
+</section>
+
+<section class="home-section" aria-labelledby="recent-writing">
+  <div class="section-heading">
+    <h2 id="recent-writing">{{ locale.recent_writing }}</h2>
+    <a href="{{ locale.writing_url | relative_url }}">{{ locale.view_archive }}</a>
+  </div>
+  {% include post-list.html limit=5 %}
+</section>

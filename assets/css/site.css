@@ -80,13 +80,25 @@ a:focus-visible {
   padding-block: 0.6rem;
 }
 
-.header-inner nav, .footer-links, .on-this-page {
+.header-links, .header-inner nav, .footer-links, .on-this-page {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 1.25rem;
 }
 
-.header-inner nav a, .footer-links a, .section-heading > a, .breadcrumb, .on-this-page {
+.header-links {
+  align-items: baseline;
+}
+
+.header-inner .language-switch {
+  gap: 0.5rem;
+}
+
+.header-inner .language-switch a {
+  text-decoration-line: underline;
+}
+
+.header-inner nav, .footer-links a, .section-heading > a, .breadcrumb, .on-this-page {
   font-size: 0.875rem;
 }
 

@@ -1,0 +1,8 @@
+{% assign donation_details = site.data.benteveo_donations %}
+<h3>{{ include.crypto_heading }}</h3>
+<p>{{ include.networks }}<br>
+  <code>{{ donation_details.crypto_address | escape }}</code>
+</p>
+
+<h3>Wise</h3>
+<p><a href="{{ donation_details.wise_url | escape }}">{{ include.wise_label }} (USD / EUR / ARS)</a>.</p>

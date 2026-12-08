@@ -1,6 +1,7 @@
 ---
 title: Recycle old hardware - combat electronic waste!
 topic: Environment
+translation_key: electronic-waste
 redirect_from: /writing/2026/04/12/say-no-to-electronic-waste/
 ---
 
@@ -26,8 +27,8 @@ Electronic waste is a major social, health and environmental issue particularly 
     in modern systems. Alternatively, find local recyclers or organizations in your community
     that revamp, adapt and distribute unused and presumably obsolete hardware to organizations,
     schools, public services, etc.
-
-    My own Project Benteveo was created with this spirit in mind.
+</p><p>
+    My own <a href="{{ '/projects/benteveo' | relative_url }}">Project Benteveo</a> was created with this spirit in mind.
   </p>
 
 ## Further reading on e-waste

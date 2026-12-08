@@ -1,0 +1,7 @@
+---
+layout: page
+---
+{% assign page_lang = page.lang | default: 'en' %}
+{% assign locale = site.data.locales[page_lang] %}
+<p class="lede">{{ locale.description | default: site.description | escape }}</p>
+{% include post-list.html %}

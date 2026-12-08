@@ -1,17 +1,21 @@
-{% if site.posts.size > 0 %}
-<ul class="post-list">
-  {% assign posts = site.posts %}
-  {% if include.limit %}
-    {% assign posts = posts | slice: 0, include.limit %}
-  {% endif %}
-  {% for post in posts %}
+{% assign listing_lang = page.lang | default: 'en' %}
+{% assign listing_locale = site.data.locales[listing_lang] %}
+{% assign listed_posts = 0 %}
+{% capture post_rows %}
+  {% for post in site.posts %}
+    {% assign post_lang = post.lang | default: 'en' %}
+    {% if post_lang != listing_lang %}{% continue %}{% endif %}
   <li>
     <span class="post-topic">{{ post.topic | escape }}</span>
     <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-    <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+    <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: listing_locale.date_format }}</time>
   </li>
+    {% assign listed_posts = listed_posts | plus: 1 %}
+    {% if include.limit and listed_posts >= include.limit %}{% break %}{% endif %}
   {% endfor %}
-</ul>
+{% endcapture %}
+{% if listed_posts > 0 %}
+<ul class="post-list">{{ post_rows }}</ul>
 {% else %}
-<p class="empty-state">No posts yet.</p>
+<p class="empty-state">{{ listing_locale.no_posts }}</p>
 {% endif %}
