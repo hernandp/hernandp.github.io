@@ -3,13 +3,12 @@ layout: page
 title: My computers history
 permalink: cpuhistory
 ---
-
 This is a list I built over the years with all computers I got, 
-from the Commodore 64 my parents bought in 1986 to today.  
+from the Commodore 64 my parents bought in 1986 to today. I have always been a computer enthusiast, and I have always preferred to build my own machines, or at least customize them as much as possible.
 
-Despite the advances done in mobile computing, specially in high powered laptop or "mobile workstations", 
-I still prefer a full blown workstation/desktop machine. I use my notebook at my job, when I need a Unix/Mac 
-system, or when my son wants to play games or view Youtube videos on the desktop machine.
+I still prefer a full blown workstation/desktop machine. The 7950X I have is an absolute beast.
+
+
 
 * 1986: CSG6510, ~1MHz (PAL C64)
 * 1990: NEC V20, 8MHz. (JUKO Turbo Motherboard). Hercules Graphics. 640K or 1MB RAM (can't remember well)
@@ -35,5 +34,8 @@ system, or when my son wants to play games or view Youtube videos on the desktop
 * 2017: Apple Macbook Pro 13-inch, Intel i5, 8GB RAM
 * 2018: Intel Core i7-4790K 4.0GHz, 16GB, NVidia Geforce GTX 1070
 * 2021: Lenovo Thinkpad T14, AMD Ryzen 4750U, 32GB.
+* 2022: Commodore 128 + 1571 Disk Drive.
+* 2023: [MEGA65 Retrocomputer](https://mega65.org) (I was member of the team, an honour to had been part of it)
 * 2024: AMD Ryzen 9 7950X, 4.7GHz, 64GB, NVidia RTX 4060
   
+
