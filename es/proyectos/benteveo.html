@@ -1,47 +1,49 @@
 ---
 layout: default
 title: Proyecto Benteveo
-description: Un controlador para la HP LaserJet 1005 en Windows 10 y 11 (x64).
+seo_title: "Controlador para HP LaserJet 1005 en Windows 10 y 11 x64 | Proyecto Benteveo"
+description: "Descargá un controlador gratuito, de código abierto y firmado digitalmente para la HP LaserJet 1005 en Windows 10 y 11 de 64 bits. Volvé a usar tu impresora original."
+og_locale: es_AR
+image_alt: "Ilustración del Proyecto Benteveo con un pájaro posado sobre una impresora HP LaserJet 1005"
 lang: es
 section: projects
 translation_key: benteveo
 permalink: /es/proyectos/benteveo/
 ---
+{% assign project = site.data.benteveo %}
 <article class="prose">
   <p class="breadcrumb"><a href="{{ '/es/proyectos/' | relative_url }}">Proyectos</a></p>
-  <h1>Proyecto Benteveo</h1>
-  <p class="lede">Una implementación abierta del controlador de la HP LaserJet 1005 para Windows 10 y 11 (x64).</p>
-  <p><img src="{{ '/img/benteveo-logo.jpg' | relative_url }}" alt="Logo del Proyecto Benteveo" width="200"></p>
+  <h1>Controlador para HP LaserJet 1005 en Windows 10 y 11 (64 bits)</h1>
+  <p class="lede">Proyecto Benteveo es un controlador gratuito y de código abierto para la impresora HP LaserJet 1005 Series original.</p>
+  <p><strong><a href="{{ project.download | escape }}">Descargá el controlador firmado (ZIP)</a></strong> (v{{ project.version }})</p>
+  <p><img src="{{ project.image | relative_url }}" alt="{{ page.image_alt | escape }}" width="200"></p>
 
   <nav class="on-this-page" aria-label="En esta página">
-    <a href="#introduccion">Introducción</a>
     <a href="#compatibilidad">Compatibilidad</a>
+    <a href="#introduccion">Propósito</a>
     <a href="#instalacion">Instalación</a>
     <a href="#descargas-y-codigo-fuente">Descargas y código fuente</a>
     <a href="#apoya-el-proyecto">Apoyá el proyecto</a>
   </nav>
 
-  <h2 id="introduccion">Introducción</h2>
-  <p>La HP LaserJet 1005 Series sigue siendo una impresora útil para el hogar y las pequeñas empresas.
-    Es un poco lenta para los estándares de hoy, pero está hecha como un tanque. HP dejó de ofrecer
-    soporte para Windows en la época de XP y Server 2003. Eso obliga a muchas personas a reemplazar
-    una impresora que todavía funciona, o a recurrir a una máquina virtual con una versión antigua de
-    Windows o a un servidor de impresión con Linux.</p>
-  <p>Con este controlador, podés imprimir directamente desde Windows 10 y 11 de 64 bits.</p>
-
-  <h3>Dale otra vida a tu equipo</h3>
-  <p>Leé más sobre el impacto ambiental y social de <a href="{{ '/es/articulos/2026/12/04/recicla-equipos-y-combate-los-residuos-electronicos/' | relative_url }}">los residuos electrónicos</a>.</p>
-
   <h2 id="compatibilidad">Compatibilidad</h2>
-  <p>Benteveo está pensado para la <strong>HP LaserJet 1005 Series</strong> en Windows 10 y Windows 11 de 64 bits.
+  <p>Benteveo admite una impresora <strong>HP LaserJet 1005 Series</strong> conectada por USB en
+    <strong>Windows 10 versión 22H2 (x64)</strong> o <strong>Windows 11 (x64)</strong>.
     El asistente de preinstalación detecta la impresora y su puerto USB.</p>
   <aside class="warning" role="note" aria-label="Advertencia">
     <p>La M1005 y la P1005 son modelos distintos. Benteveo no es compatible con esas impresoras.</p>
   </aside>
 
+  <h2 id="introduccion">Propósito</h2>
+  <p>HP dejó de dar soporte para la LaserJet 1005 en la época de Windows XP. Con Benteveo podés imprimir
+    desde Windows 10 y 11 (x64) sin una máquina virtual ni un servidor de impresión con Linux, y así
+    seguir usando una impresora confiable y reducir los <a href="{{ '/es/articulos/2026/12/04/recicla-equipos-y-combate-los-residuos-electronicos/' | relative_url }}">residuos electrónicos</a>.</p>
+
   <h2 id="instalacion">Instalación</h2>
+  <p>Vas a necesitar el archivo de firmware original <code>sihp1005.img</code> del software de HP.
+    El ZIP de Benteveo no lo incluye.</p>
   <ol>
-    <li><a href="#descargas-y-codigo-fuente">Descargá el ZIP</a> y extraé todo su contenido.
+    <li>Extraé todo el contenido del ZIP.
       Mantené los archivos juntos en la misma carpeta. Conectá la impresora por USB y encendela.</li>
     <li>Ejecutá <code>BenteveoPrerequisites.exe</code> desde la carpeta que contiene <code>lj1005.inf</code>
       y hacé clic en <strong>Next</strong>. Seguí las indicaciones para verificar la firma y preparar
@@ -67,7 +69,9 @@ permalink: /es/proyectos/benteveo/
   </ol>
 
   <h2 id="descargas-y-codigo-fuente">Descargas y código fuente</h2>
-  <p><a href="https://github.com/hernandp/OpenHPZJS1005-x64-drv/releases/download/0.9.1/Benteveo-HPLJ1005-x64-0.9.1-certum-signed.zip">Descargar Benteveo 0.9.1 (ZIP)</a> para Windows 10 y 11 de 64 bits.</p>
+  <p><a href="{{ project.download | escape }}">Descargá Benteveo {{ project.version }} (ZIP)</a>.
+    Certum firmó digitalmente este paquete de preproducción para Windows x64.</p>
+  <p><a href="{{ project.repository | escape }}">Consultá el código fuente del controlador en GitHub</a>.</p>
 
   <h2 id="apoya-el-proyecto">Apoyá el proyecto</h2>
   <p>Si Benteveo te ayudó a seguir usando tu impresora, podés hacer una contribución.

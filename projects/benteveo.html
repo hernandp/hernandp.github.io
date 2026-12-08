@@ -1,84 +1,74 @@
 ---
 layout: default
 title: Project Benteveo
-description: A driver for the HP LaserJet 1005 on Windows 10 and 11 (x64).
+seo_title: "HP LaserJet 1005 Driver for Windows 10 & 11 x64 | Project Benteveo"
+description: "Download a free, open-source, digitally signed HP LaserJet 1005 printer driver for Windows 10 and Windows 11 x64. Restore your original LaserJet 1005 on modern Windows systems."
+og_locale: en_US
+image_alt: "Project Benteveo illustration of a bird perched on an HP LaserJet 1005 printer"
 section: projects
 translation_key: benteveo
 permalink: /projects/benteveo/
 redirect_from: /benteveo/
 ---
+{% assign project = site.data.benteveo %}
 <article class="prose">
   <p class="breadcrumb"><a href="{{ '/projects/' | relative_url }}">Projects</a></p>
-  <h1>Project Benteveo</h1>
-  <p class="lede">
-    An open implementation of the HP Laserjet 1005 Driver for Windows 10 and 11 (x64)
-
-    </p>
-  <p><img src="{{ '/img/benteveo-logo.jpg' | relative_url }}" alt="Project Benteveo logo" width="200"></p>
+  <h1>HP LaserJet 1005 driver for Windows 10 and 11 (64-bit)</h1>
+  <p class="lede">Project Benteveo is a free, open-source printer driver for the original HP LaserJet 1005 Series.</p>
+  <p><strong><a href="{{ project.download | escape }}">Download the signed driver ZIP</a></strong> (v{{ project.version }})</p>
+  <p><img src="{{ project.image | relative_url }}" alt="{{ page.image_alt | escape }}" width="200"></p>
 
   <nav class="on-this-page" aria-label="On this page">
-    <a href="#intro">Introduction</a>
     <a href="#compatibility">Compatibility</a>
+    <a href="#intro">Purpose</a>
     <a href="#installation">Installation</a>
     <a href="#downloads-and-source">Downloads and source</a>
     <a href="#support">Support the project</a>
   </nav>
 
-  <h2 id="intro">Introduction</h2>
-  <p>
-  The HP Laserjet Series 1005 is a perfectly suitable printer for home and small business, it is a bit slow
-  for today standards, but it is built like a tank!  Unfortunately, HP abandoned software support
-  for Windows in the XP/2003 era, forcing users either to buy a new (usually lower-quality) printer,
-  contributing to worldwide electronic waste, or recurring to hacks such as VMs with old Windows versions,
-  or some Linux distribution
-  just to run a CUPS or printer server.
-  </p>
-  <p>This driver allows you to natively print in 64-bit Windows 10/11, as it should be.</p>
-
-  <h3>Recycle your hardware. Combat electronic waste!</h3>
-  <p>Click <a href="{{ '/writing/2026/04/12/say-no-to-electronic-waste/' | relative_url }}">here</a> for updated information on this environmental and social issue.</p>
-
   <h2 id="compatibility">Compatibility</h2>
-  <p>Project Benteveo is targeted at the <b>HP LaserJet 1005 Series</b> on 64-bit Windows 10 and Windows 11.
-    The driver preinstallation wizard will detect the printer and USB port properly.
-  </p>
+  <p>The driver supports one <strong>HP LaserJet 1005 Series</strong> printer connected by USB on
+    <strong>Windows 10 version 22H2 (x64)</strong> or <strong>Windows 11 (x64)</strong>.
+    The preinstallation wizard detects the printer and its USB port.</p>
   <aside class="warning" id="printer-compatibility-warning" role="note" aria-label="Warning">
-    <p>Note that the M1005/P1005 are different printers not supported by Benteveo.</p>
+    <p>The HP LaserJet M1005 and P1005 are different models and are unsupported by Benteveo.</p>
   </aside>
 
-  <h2 id="installation">Installation</h2>
-  <p>
-    <ul>
-<li>Extract the entire ZIP and keep the files together. Connect the printer to
-   USB and turn it on</li>
-<li>Run BenteveoPrerequisites.exe beside lj1005.inf and click Next. Follow the
-   prompts to verify the signature and prepare the firmware. If needed, use
-   Browse for firmware to select your original sihp1005.img.</li>
-<li>Note the USB port and INF path shown on the ready screen. Click Open Add
-   Printer Wizard. Choose Add a local printer or network printer with manual
-   settings, then click Next.</li>
-<li>Choose Use an existing port, select the exact USB port reported by the
-   prerequisite wizard, and click Next.</li>
-<li>Click Have Disk, then Browse. Select lj1005.inf in the extracted folder.
-   Click Open, then OK. Select HP Laserjet 1005 (Project Benteveo Driver) and
-   continue. If Windows asks for publisher approval, compare the publisher
-   with the signer listed in BUILD-INFO.json before approving.</li>
-<li>Finish the wizard before printing. Open Printer properties, confirm the
-   USB port on the Ports tab, and enable bidirectional support.</li>
-<li>In Advanced > Printing Defaults and in Printing preferences, select A4
-   or US Letter to match the paper in the tray. Windows can select Letter
-   initially. Load one matching sheet and click Print Test Page in Printer
-   properties.</li>
-</ul>
+  <h2 id="intro">Purpose</h2>
+  <p>HP dropped Windows support for the LaserJet 1005 in the XP era. Benteveo lets you print directly from
+    Windows 10 and 11 (x64) without a virtual machine or Linux print server, keeping a reliable printer
+    in use and reducing <a href="{{ '/writing/2026/12/04/say-no-to-electronic-waste/' | relative_url }}">electronic waste</a>.</p>
 
-  </p>
+  <h2 id="installation">Installation</h2>
+  <p>You’ll need the original HP firmware file, <code>sihp1005.img</code>, from your HP software.
+    The Benteveo ZIP does not include it.</p>
+  <ol>
+    <li>Extract the entire ZIP and keep the files together. Connect the printer to
+      USB and turn it on.</li>
+    <li>Run <code>BenteveoPrerequisites.exe</code> beside <code>lj1005.inf</code> and click <strong>Next</strong>. Follow the
+      prompts to verify the signature and prepare the firmware. If needed, use
+      <strong>Browse for firmware</strong> to select your original <code>sihp1005.img</code>.</li>
+    <li>Note the USB port and INF path shown on the ready screen. Click <strong>Open Add
+      Printer Wizard</strong>. Choose <strong>Add a local printer or network printer with manual
+      settings</strong>, then click <strong>Next</strong>.</li>
+    <li>Choose <strong>Use an existing port</strong>, select the exact USB port reported by the
+      prerequisite wizard, and click <strong>Next</strong>.</li>
+    <li>Click <strong>Have Disk</strong>, then <strong>Browse</strong>. Select <code>lj1005.inf</code> in the extracted folder.
+      Click <strong>Open</strong>, then <strong>OK</strong>. Select <strong>HP Laserjet 1005 (Project Benteveo Driver)</strong> and
+      continue. If Windows asks for publisher approval, compare the publisher
+      with the signer listed in <code>BUILD-INFO.json</code> before approving.</li>
+    <li>Finish the wizard before printing. Open <strong>Printer properties</strong>, confirm the
+      USB port on the <strong>Ports</strong> tab, and enable bidirectional support.</li>
+    <li>In <strong>Advanced &gt; Printing Defaults</strong> and in <strong>Printing preferences</strong>, select A4
+      or US Letter to match the paper in the tray. Windows can select Letter
+      initially. Load one matching sheet and click <strong>Print Test Page</strong> in <strong>Printer
+      properties</strong>.</li>
+  </ol>
 
   <h2 id="downloads-and-source">Downloads and source</h2>
-  <hr>
-  <table>
-    <tr><td><b>Benteveo HP Laserjet 1005 Driver for Windows 10/11 x64 v0.9.1</b></td></tr>
-    <tr><td><a href="https://github.com/hernandp/OpenHPZJS1005-x64-drv/releases/download/0.9.1/Benteveo-HPLJ1005-x64-0.9.1-certum-signed.zip">Download ZIP</a></td></tr>
-  </table>
+  <p><a href="{{ project.download | escape }}">Download Benteveo {{ project.version }} (ZIP)</a>.
+    Certum digitally signed this pre-production release package for Windows x64.</p>
+  <p><a href="{{ project.repository | escape }}">View the driver source code on GitHub</a>.</p>
 
   <h2 id="support">Support the project</h2>
   <p>If Benteveo helped you keep your printer in use, consider making a contribution.
