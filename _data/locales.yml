@@ -1,0 +1,47 @@
+en:
+  name: English
+  home: /
+  skip_link: Skip to content
+  main_navigation: Main navigation
+  language_navigation: Language
+  writing: Writing
+  writing_url: /writing/
+  projects: Projects
+  projects_url: /projects/
+  about: About / Contact me
+  about_url: /about/
+  featured_project: Featured project
+  all_projects: All projects
+  recent_writing: Recent writing
+  view_archive: View archive
+  no_posts: No posts yet.
+  date_format: '%b %-d, %Y'
+  feed_label: RSS
+  benteveo_title: Project Benteveo
+  benteveo_url: /projects/benteveo/
+  benteveo_description: A driver for the HP LaserJet 1005 on Windows 10 and 11 (x64).
+
+es:
+  name: Español
+  site_title: Página personal de Hernán Di Pietro
+  description: Apuntes sobre política, ideas y tecnología.
+  home: /es/
+  skip_link: Ir al contenido
+  main_navigation: Navegación principal
+  language_navigation: Idioma
+  writing: Artículos
+  writing_url: /es/articulos/
+  projects: Proyectos
+  projects_url: /es/proyectos/
+  about: Acerca de mí / Contacto
+  about_url: /es/acerca/
+  featured_project: Proyecto destacado
+  all_projects: Todos los proyectos
+  recent_writing: Artículos recientes
+  view_archive: Ver el archivo
+  no_posts: Todavía no hay artículos.
+  date_format: '%d/%m/%Y'
+  feed_label: RSS (todos los idiomas)
+  benteveo_title: Proyecto Benteveo
+  benteveo_url: /es/proyectos/benteveo/
+  benteveo_description: Un controlador para la HP LaserJet 1005 en Windows 10 y 11 (x64).

@@ -1,0 +1,7 @@
+<div class="project-summary">
+  {% assign heading = include.heading | default: 'h3' %}
+  {% assign summary_lang = page.lang | default: 'en' %}
+  {% assign summary_locale = site.data.locales[summary_lang] %}
+  <{{ heading }}><a href="{{ summary_locale.benteveo_url | relative_url }}">{{ summary_locale.benteveo_title }}</a></{{ heading }}>
+  <p>{{ summary_locale.benteveo_description }}</p>
+</div>

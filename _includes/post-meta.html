@@ -1,0 +1,6 @@
+{% assign post_lang = include.post.lang | default: 'en' %}
+{% assign post_locale = site.data.locales[post_lang] %}
+<p class="post-meta">
+  <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: post_locale.date_format }}</time>
+  {% if include.post.topic %}<span>{{ include.post.topic | escape }}</span>{% endif %}
+</p>

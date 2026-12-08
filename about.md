@@ -1,18 +1,13 @@
 ---
 layout: page
 title: About
+translation_key: about
 permalink: /about/
 ---
+I'm Hernán Di Pietro. This is where I share my writing on politics, ideas, and technology, along with software projects such as [Project Benteveo]({{ '/projects/benteveo/' | relative_url }}), a Windows driver I wrote for HP LaserJet printers.
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+I also keep a [history of the computers I've used]({% link history.md %}), from my Commodore 64 onward.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+You can find me on [GitHub](https://github.com/{{ site.github_username }}).
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+Email me at [{{ site.data.contact.email }}](mailto:{{ site.data.contact.email }}).
