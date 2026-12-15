@@ -242,6 +242,10 @@ h1 {
   line-height: 1.55;
 }
 
+.project-disclaimer {
+  font-size: 0.875rem;
+}
+
 .prose > h2 {
   margin-top: 2rem;
   font-size: 1.75rem;
