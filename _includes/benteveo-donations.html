@@ -1,8 +1,18 @@
 {% assign donation_details = site.data.benteveo_donations %}
-<h3>{{ include.crypto_heading }}</h3>
+<h3><strong>PayPal</strong></h3>
+<form class="paypal-donation-form" action="https://www.paypal.com/donate" method="post" target="_top">
+  <input type="hidden" name="hosted_button_id" value="FM9XUZ93NEVMQ">
+  <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"
+    name="submit" alt="{{ include.paypal_label | escape }}">
+  <img src="https://www.paypal.com/en_AR/i/scr/pixel.gif" alt="" width="1" height="1">
+</form>
+
+<hr class="donation-divider">
+<h3><strong>{{ include.crypto_heading }}</strong></h3>
 <p>{{ include.networks }}<br>
   <code>{{ donation_details.crypto_address | escape }}</code>
 </p>
 
-<h3>Wise</h3>
+<hr class="donation-divider">
+<h3><strong>Wise</strong></h3>
 <p><a href="{{ donation_details.wise_url | escape }}">{{ include.wise_label }} (USD / EUR / ARS)</a>.</p>

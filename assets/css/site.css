@@ -246,6 +246,16 @@ h1 {
   font-size: 0.875rem;
 }
 
+.paypal-donation-form {
+  margin-block-start: 1.75rem;
+}
+
+.donation-divider {
+  border: 0;
+  border-top: 1px solid #d0d0d0;
+  margin-block: 1.25rem;
+}
+
 .prose > h2 {
   margin-top: 2rem;
   font-size: 1.75rem;
