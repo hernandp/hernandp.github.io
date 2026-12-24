@@ -288,6 +288,57 @@ h1 {
   background: var(--project);
 }
 
+.prose pre:has(code),
+.prose pre code,
+.codex-quote code {
+  font-family: ui-monospace, Consolas, "Liberation Mono", monospace;
+  font-size: 0.875rem;
+}
+
+.codex-quote {
+  margin: 1.25rem 0;
+  padding: 1rem clamp(1rem, 3vw, 1.5rem);
+  border-inline-start: 3px solid;
+}
+
+.codex-quote--prompt {
+  border-color: #ad8b45;
+  background: var(--project);
+}
+
+.codex-quote--response {
+  border-color: var(--accent);
+  background: #f0eef8;
+}
+
+.codex-quote-label {
+  margin: 0 0 0.75rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.codex-quote > :last-child {
+  margin-block-end: 0;
+}
+
+.codex-quote pre {
+  background: var(--paper);
+}
+
+.codex-quote table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.codex-quote th,
+.codex-quote td {
+  padding: 0.5rem;
+  border-block-end: 1px solid #d9d6e7;
+  vertical-align: top;
+}
+
 .warning {
   position: relative;
   margin: 1rem 0;
